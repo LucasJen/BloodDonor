@@ -1,0 +1,17 @@
+<h2>Blood Donor eligibility Check</h2>
+
+<form method="POST" action ="/submitDonorForm">
+
+    <label for="firstName">First name</label>
+    <input id="firstName" type="text" name="firstName"
+        {{#donor.firstName}}value="{{donor.firstName}}"{{/donor.firstName}}>
+
+    <Label for="age">Age in years</Label>
+    <input id="age" type="number" name="age" value="{{donor.age}}">
+
+    <Label for="weight">Weight in pounds</Label>
+    <input id="weight" type="number" name="weight" value="{{donor.weight}}">
+
+    <button type="submit">Check eligibility</button>
+
+</form>
