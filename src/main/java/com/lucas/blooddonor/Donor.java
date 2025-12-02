@@ -1,10 +1,22 @@
 package com.lucas.blooddonor;
 
-public class Donor {
+import jakarta.validation.constraints.*;
 
+public class Donor {
+    // Donor class created to store the inputted field information from users.
+    // the "@" tags are tags for mustache to apply conditions to data quality for the inputs.
+    @NotNull(message="Name is required")
+    @NotBlank(message="Name is required")
+    @Size(min=2, max=50, message="Name must be at least 2 characters")
     private String firstName;
-    int age;
-    int weight;
+
+    @Min(value=0, message="Age must be a postiive number")
+    @Max(value = 130, message="Age must be 130 or less")
+    private int age;
+
+    @Min(value=5, message="Weight must be at least 5")
+    @Max(value=600, message="Weight must be 600lbs or less")
+    private int weight;
 
     public Donor() {}
 
