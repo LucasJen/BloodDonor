@@ -41,7 +41,7 @@ public class BloodDonorController {
                 ineligibleReasons.add("Weight must be greater than 110");
             }
 
-            //look at legnth of the list. if there are any reasons, then the user is inelligible.
+            //look at length of the list. if there are any reasons, then the user is inelligible.
 
             if (ineligibleReasons.isEmpty()) {
                 resultMessage = "You may be eligible to donate blood";

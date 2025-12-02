@@ -4,12 +4,13 @@
 
 <form method="POST" action ="/submitDonorForm">
 
+    <!-- this page will take all user input and store it in the Donor Object -->
     <label for="firstName">First name</label>
     <input id="firstName" type="text" name="firstName"
         {{#donor.firstName}}value="{{donor.firstName}}"{{/donor.firstName}}>
 
-    {{#validationErrorMap.firstName}}
-
+    {{#validationErrorMap.firstName}} <!-- checks for error and outputs formatted string -->
+        <div class="error">{{.}}</div>
     {{/validationErrorMap.firstName}}
 
     <Label for="age">Age in years</Label>
